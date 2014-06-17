@@ -6,4 +6,4 @@ E2guardian - Fork of Dansguardian Project with many improvements and bug fixes.
 
 [2 - Installation](Installation)
 
-[3 Configuration](Configuration)
+[3 - Configuration](Configuration)
