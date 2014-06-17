@@ -1,19 +1,19 @@
-Changed/Added features in e2guardian 3.0.1 not found in Dansguardian 2.12.0.3
+### Changed/Added features in e2guardian 3.0.1 not found in Dansguardian 2.12.0.3
 
 Words in CAPITALS are the corresponding pre complier directives.
 Tuning settings introduced/changed:
 
-    mapauthtoports conf option added - when off scans all auth plugs on every listening addr/port, when on maps auth plugins to addr/ports, default on
+*     mapauthtoports conf option added - when off scans all auth plugs on every listening addr/port, when on maps auth plugins to addr/ports, default on
 
-    Added, nonstandarddelimiter per filtergroupe By frederic Bourgeois
+*     Added, nonstandarddelimiter per filtergroupe By frederic Bourgeois
 
-    mapportstoips conf option added - when off listens on every filterports on every IP address,
+*     mapportstoips conf option added - when off listens on every filterports on every IP address,
 
-    when on maps filterports to filterip's, default on
+*     when on maps filterports to filterip's, default on
 
-    maxlogitemlength now defaults to 2000. Unlimited option removed due to potential buffer overflow issues.
+*     maxlogitemlength now defaults to 2000. Unlimited option removed due to potential buffer overflow issues.
 
-Logic Changes:
+**Logic Changes:**
 
 Rewrite of main process loop to reduce dependency on select() call which limited the number of child processes. Use of epoll() on Linux systems makes the engine faster, more efficient and scaleable.
 
@@ -52,44 +52,44 @@ Messages file amended:
 Amendments to messages file – user and log messages have been made more meaningful for the user and new messages added for the new list types introduced. A version of the messages file with legacy worded messages is provided as messages.alt (UKenglish only). Translations are required into other languages, please submit these to maintainer@e2guardian.org and these will be included in a future release.
 Other changes:
 
-    URLs with # no longer truncated when reading lists
-    Warning message about reporting level by Frederic Bourgeois
-    Added, full banned URL, including parameters, for sslaccesdenied By frederic Bourgeois
-    Fix Libpcre crash by Russell coker from Debian
-    Fix BSD crash (process forking out of control) By Philip Pearce and Martin Coco
+*     URLs with # no longer truncated when reading lists
+*     Warning message about reporting level by Frederic Bourgeois
+*     Added, full banned URL, including parameters, for sslaccesdenied By frederic Bourgeois
+*     Fix Libpcre crash by Russell coker from Debian
+*     Fix BSD crash (process forking out of control) By Philip Pearce and Martin Coco
 
 Unofficial DansGuardian release code incorporated into e2guardian:-
 
 June 2013 - DansGuardian 2.12.0.7
 
-    Added, DansGuardian now supports epoll (partial and Linux only), bringing large increases in performance and scalability to Linux System - By Philip Pearce (e2bn.org) This feature must be used with --with-filedescriptors=N compile option.
+*     Added, DansGuardian now supports epoll (partial and Linux only), bringing large increases in performance and scalability to Linux System - By Philip Pearce (e2bn.org) This feature must be used with --with-filedescriptors=N compile option.
 
-    Fixed security bug, Dansguardian uses -USER- and -REASONGIVEN- that are replaced with what is necessary. In the authentication if we input html code or javascript it will include it on the error page, Thanks to Alfredo Sylva for report. - by frederic Bourgeois
+*     Fixed security bug, Dansguardian uses -USER- and -REASONGIVEN- that are replaced with what is necessary. In the authentication if we input html code or javascript it will include it on the error page, Thanks to Alfredo Sylva for report. - by frederic Bourgeois
 
 May 2013 - DansGuardian 2.12.0.6
 
-    Fixed Reportinglevel per filtegroup By frederic Bourgeois
-    Added sslaccessdeniedaddress (fix HTTPS denied blanck page with reporting level 3 - only with firefox -) By frederic Bourgeois
-    Added ssldeniedrewrite (fix HTTPS denied blanck page with reporting level 3, need an HTTPS website - By frederic Bourgeois
-    Added zero value (optional) for some options, like maxcontentramcachescansize - By frederic Bourgeois
-    Some minor efficiency improvements (remove GCC warning, etc) - By Frederic Bourgeois
+*     Fixed Reportinglevel per filtegroup By frederic Bourgeois
+*     Added sslaccessdeniedaddress (fix HTTPS denied blanck page with reporting level 3 - only with firefox -) By frederic Bourgeois
+*     Added ssldeniedrewrite (fix HTTPS denied blanck page with reporting level 3, need an HTTPS website - By frederic Bourgeois
+*     Added zero value (optional) for some options, like maxcontentramcachescansize - By frederic Bourgeois
+*     Some minor efficiency improvements (remove GCC warning, etc) - By Frederic Bourgeois
 
 April 2013 - DansGuardian 2.12.0.5 - alpha
 
-    Increase max children to support large networks by Frederic Bourgeois This new option is used to define the number of file descriptors for DansGuardian on large system Need to recompile DansGuardian with the --with-filedescriptors=N compile option configure option --with-filedescriptors=N N=MaxChildren Max
+*     Increase max children to support large networks by Frederic Bourgeois This new option is used to define the number of file descriptors for DansGuardian on large system Need to recompile DansGuardian with the --with-filedescriptors=N compile option configure option --with-filedescriptors=N N=MaxChildren Max
 
 January 2013 - Dansguardian 2.12.0.4 - alpha
 
-    Set persistent cnx timeout in e2guardian.conf by Frederic Bourgeois
-    Multiple auth fixed - checked only with one port - (crash fixed before patch #9) - by Frédéric Bourgeois
-    French translation update (accents problem) - by Frédéric Bourgeois
-    Added allow regex header filtering with greylist - Frédéric Bourgeois
-    MITM issues null ceriticate end date value (fixed) - by Marcelloc
-    Concat values resulting in /// on cert path (fixed) - by Marcelloc
-    Mitm_magic check code does not work, even if you do not set any mitm key (disabled in code)(ConnectionHandler.cpp) - by Marcelloc
-    Re-include general max_upload_size general option - use max_upload_size general value if not set in filtergrouplist - by Marcelloc
-    Fixed maxuploadsize silently ignored - all posts blocked - (patch #12) by Frederic Bourgeois
-    Applied patch 1 (allow regex filtering with greylist) - by Frederic Bourgeois
-    Fixed minor compilation error - by Frederic Bourgeois
-    Applied patch 13 (CONNECT broken due to attempted persistency) - by Nils Goroll
+*     Set persistent cnx timeout in e2guardian.conf by Frederic Bourgeois
+*     Multiple auth fixed - checked only with one port - (crash fixed before patch #9) - by Frédéric Bourgeois
+*     French translation update (accents problem) - by Frédéric Bourgeois
+*     Added allow regex header filtering with greylist - Frédéric Bourgeois
+*     MITM issues null ceriticate end date value (fixed) - by Marcelloc
+*     Concat values resulting in /// on cert path (fixed) - by Marcelloc
+*     Mitm_magic check code does not work, even if you do not set any mitm key (disabled in code)(ConnectionHandler.cpp) - by Marcelloc
+*     Re-include general max_upload_size general option - use max_upload_size general value if not set in filtergrouplist - by Marcelloc
+*     Fixed maxuploadsize silently ignored - all posts blocked - (patch #12) by Frederic Bourgeois
+*     Applied patch 1 (allow regex filtering with greylist) - by Frederic Bourgeois
+*     Fixed minor compilation error - by Frederic Bourgeois
+*     Applied patch 13 (CONNECT broken due to attempted persistency) - by Nils Goroll
 
