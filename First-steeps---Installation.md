@@ -9,7 +9,9 @@ Run make install to create the directory structure, install all the files in the
 ## 2 - replace dansguardian 
 
 1 - compil e2guardian without make install 
+
 2 - Put the entire directory on the destination machine
+
 3 - run the script in migration_installation directoy
 
 You need to migrate some configurations, the new rule is - **all the filtering options are now in e2guardianfx.conf** - e2guardian.conf is present only for the engine options.
