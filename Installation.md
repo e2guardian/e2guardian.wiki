@@ -1,16 +1,13 @@
-You need the standard development tools installed such as glibc, autoconf, automake, gcc, libadns1-dev and make
+# Installation guidelines
+You can install E2Guardian on any linux based system and guidelines are provided to compile from sources. A debian package is also available to install on Debian based distros. Step-by-step howtos to install on Ubuntu and slackware are provided, see the links below.
 
-./autogen.sh
+[1. Install from sources](Installation From Sources)  
 
-./configure '--prefix=/usr' '--enable-clamd=yes' '--with-proxyuser=e2guardian' '--with-proxygroup=e2guardian' '--sysconfdir=/etc' '--localstatedir=/var' '--enable-icap=yes' '--enable-commandline=yes' '--enable-email=yes' '--enable-ntlm=yes' '--enable-trickledm=yes' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' 'CXXFLAGS=-g -O2 -fstack-protector --param=ssp-buffer-size=4 -Wformat -Werror=format-security' 'LDFLAGS=-Wl,-z,relro' 'CPPFLAGS=-D_FORTIFY_SOURCE=2' 'CFLAGS=-g -O2 -fstack-protector --param=ssp-buffer-size=4 -Wformat -Werror=format-security' '--enable-pcre=yes' '--with-filedescriptors=1000' '--enable-dnsauth=yes' '--enable-refererexception=yes' && make
+[2. Install on Ubuntu](Install on Ubuntu)  
 
-Run make install to create the directory structure, install all the files in the chosen paths and set permissions as appropriate.
-2 - replace dansguardian
+[3. Install on Slackware](Install on Slackware)  
 
-1 - compil e2guardian without make install
+## Prerequisites
+Regardless of how you install e2guardian, **you will need a working proxy on your network** that E2G can leverage to actually fetch the pages. The most commonly used proxy is Squid, but tinyproxy or oops will work too (or any other for that matters).
 
-2 - Put the entire directory on the destination machine
-
-3 - run the script in migration_installation directoy
-
-You need to migrate some configurations, the new rule is - all the filtering options are now in e2guardianfx.conf - e2guardian.conf is present only for the engine options.
+Installing and configuring a proxy, given also the variety, is beyond the scope of this document, but there will be some basic instructions on individual howtos.
