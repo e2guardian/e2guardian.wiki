@@ -1,7 +1,7 @@
 # Installation guidelines
 You can install E2Guardian on any linux based system and guidelines are provided to compile from sources. A debian package is also available to install on Debian based distros. Step-by-step howtos to install on Ubuntu and slackware are provided, see the links below.
 
-[1. Install from sources](Installation From Sources)  
+[1. Install from sources](Installation From Source)  
 
 [2. Install on Ubuntu](Install on Ubuntu)  
 
