@@ -8,7 +8,7 @@ If you need help please look through the pages and this wiki and if that doesn't
 ## Features
 
 * Built-in content scanner plugin system which includes AV scanning.
-* Can be configured to have multiple filter configurations to provide varying degrees of web filtering to * different groups of users.
+* Can be configured to have multiple filter configurations to provide varying degrees of web filtering to different groups of users.
 * SSL Inspection (Version 3.1 Needed)
 * NTLM and persistent connection support.
 * Digest authentication support
