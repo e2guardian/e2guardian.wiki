@@ -48,3 +48,17 @@ Please see pick from a topic below depending on what you're looking for:
 If you'd like to reach out to developers and the rest of the community the best way is the Google Group:
 
 https://groups.google.com/forum/#!forum/e2guardian
+
+## Report an issue
+If you'd like to report an issue please use the [E2G's Issue tracker](https://github.com/e2guardian/e2guardian/issues). Please stick to actual issue and feature requests for this tracker. If you just have a question use the group mentioned in the previous section.
+
+If you are reporting an issue please be sure to mention the following information:
+
+* E2G version
+* Proxy used and version
+* Your client and browser
+* OS and version
+* The steps to reproduce the issue
+* Any relevant logs from _/var/log/e2guardian/access.log_ or wherever you are sending your logs to if you changed the default path.
+
+The team will do its best to comment on the issue in a timely fashion, thank you
