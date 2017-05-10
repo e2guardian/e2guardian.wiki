@@ -7,6 +7,21 @@ If you are on a debian based distro you can install all the needed dependencies 
 
 For that to work you will need to have a source mirror in your _/etc/apt/sources.list_.
 
+## Getting E2G sources
+E2G sources can be downloaded directly from the git repository or from a tarball. Tarballs are available at the release page, for latest you can use this [link](https://github.com/e2guardian/e2guardian/releases/latest).
+
+### Selecting a git branch to compile
+If you are trying to compile a specific version or test the dev version, you should be cloning the git repository and then use whatever target branch is appropriate for your task. So for example if you are interested in the dev branch, at the time of speaking,that would be [v4develop](https://github.com/e2guardian/e2guardian/tree/v4develop) or to compile the new 4.1 release that would be [v4.1](https://github.com/e2guardian/e2guardian/tree/v4.1).
+
+Steps:
+* git clone https://github.com/e2guardian/e2guardian.git
+* cd e2guardian
+* git branch -a (to list all the branches. Note _master_ will have a * next to it indicating it's the selected branch)
+* git checkout v4.1 (if you wanted to compile the 4.1 release)
+* git branch -a (to confirm that you have v4.1 branch selected, again look for the * next to it)
+
+Done. Enjoy compiling.
+
 ## Compile E2G
 
 1. get the sources code either by downloading a tar from the [releases page](https://github.com/e2guardian/e2guardian/releases) or by cloning the repository ( git clone https://github.com/e2guardian/e2guardian.git )
