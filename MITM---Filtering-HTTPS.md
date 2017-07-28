@@ -37,6 +37,8 @@ To get MITM to work you need to configure it in the main config file, e2guardian
 
 To enable MITM for a specific group set sslmitm = on in that grou's e2guardianfx.conf file.
 
+A note about _sslcertcheck_, to not be confused with _mitmcheckcert_: former is only used when mitm is off, it makes a connect to the proxy to check the target host certificate and will abort client connection if cert check fails; _mitmcheckcert_ is by default on in MITM mode and does a certificate check on making a SSL connection to a target host after e2g has already established a ssl session with the browser and if cert check fails a block page is returned to the user with the reason for the block.
+
 # Filtering lists and MITM
 Sites in the exception lists are treated in the same way as before (i.e. NOT unencrypted) so sites dealing with sensitive information that should not be intercepted (e.g. bank finance, account logins, etc) and other sites
 deemed 'safe' can be made exempt from being examined.
@@ -46,8 +48,6 @@ You may notice that a file/list called _bannedsslsites_, but to be clear that li
 To get MITM to work make sure to set ssllegacylogic = off in e2guardianfx.conf (this is default)
 
 Also if option  onlymitmsslgrey = 'on' then only sites in the greysslsitelist will be MITM - This may be useful if you have limited processing power on your system.
-
-Last but not least, a note about _sslcertcheck_, to not be confused with _mitmcheckcert_: former is only used when mitm is off, it makes a connect to the proxy to check the target host certificate and will abort client connection if cert check fails; _mitmcheckcert_ is by default on in MITM mode and does a certificate check on making a SSL connection to a target host after e2g has already established a ssl session with the browser and if cert check fails a block page is returned to the user with the reason for the block.
 
 # Browser setup
 Because a connection is intercepted and re-encrypted with a self-signed certificate, browsers will throw an error that the connection is not safe. To fix this all clients will need to install and trust your CA/certificate.
