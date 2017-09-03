@@ -66,3 +66,11 @@ This is where the filtering action happens. The primary tunables are again your 
 The other key setting is the _naughtiness_ level, which like we mentioned earlier is what controls if a page is blocked or not depending on its content and wordslists.
 
 Everything else can stay default however if you wish to be able to override a ban, you want to set _bypass_ to a number greater than 0 and customize your access denied page. For more information on bypass see [this](http://contentfilter.futuragts.com/wiki/doku.php?id=bypassing_dansguardian)
+
+## Misc
+There are a few variables that aren't about performance tuning, but can greatly influence the behavior of E2G and so we include those here:
+
+### maxheaderlines
+When a request is made to a remote server a number of headers are returned along with the page's data. In some cases the number of headers returned can be really high or artificially high as a way to attack the client. As such E2G limits how many headers can be sent before it considers the server malicious and closes the connection.
+
+By default that number is 40, however this can be too conservative for some complex sites backed up by chatty services. If this number is too low E2G will return a 502 Gateway Error, effectively making the site unreachable. If you are affected by this it's ok to raise that variable to maybe 100 and retry. There shouldn't be many cases where that number should exceed a hundred, although the acceptable values are all the way up to 2000.
