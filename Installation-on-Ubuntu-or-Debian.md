@@ -82,5 +82,5 @@ To put E2G to use the last step is to reconfigure your browser. How to define a
 proxy for whatever browser you use is outside of scope of this doc, but here's
 two guides for Chrome and Firefox, feel free to google for others:
 
-- https://support.mozilla.org/t5/Manage-preferences-and-add-ons/Advanced-panel-Accessibility-browsing-network-updates-and-other/ta-p/3333
+- https://support.mozilla.org/en-US/kb/connection-settings-firefox
 - https://www.expressvpn.com/support/troubleshooting/google-chrome-no-proxy/
