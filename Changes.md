@@ -1,3 +1,21 @@
+### Here the principal features added
+
+| Version | Latest Release | Date | Features added |
+| :---: | :---: | :---: | :---: |
+| **1.0** | x | x | Dansguardian V1 |
+| **2.0** | 2.12 | Jul 01 | Dansguardian V2 |
+| **3.0** | 3.0.4 | May 14 | My name is E2guardian (Dansguardian fork)<br>pre-release |
+| 3.1 | 3.1.2 | Jun 14 | Global code review<br>Man in the middle<br>Check certificates |
+| 3.2 | 3.2.0 | Aug 15 | Update SSLMITM |
+| 3.4 | 3.4.0.3 | Jan 16 | Squid Log Format |
+| 3.5 | 3.5.1 | Feb 17 | Bug fixes |
+| **4.0** | 4.0.2 | Jan 17 | pre-release |
+| 4.1.0 | 4.1.5 | Apr 17 | The parent children process model is replaced by a queue/threads based model<br>Global code review<br>Change lists with no interruption of service |
+| **5.0** | 5.0 | Jan 18 | pre-release |
+| 5.1 | 5.1.2 | Jun 18 | E2guardian can be used like a proxy (without identification)<br>E2guardian can be used with Docker<br>It can be an ICAP server<br>Storyboard's logic added |
+| 5.2 | 5.2.2 | Aug 18 | Global code review<br>It can be an ICAP client |
+
+
 ### Changed/Added features in e2guardian 3.0.1 not found in Dansguardian 2.12.0.3
 
 Words in CAPITALS are the corresponding pre complier directives.
