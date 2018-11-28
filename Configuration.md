@@ -3,7 +3,7 @@
 E2Guardian is a modern fork of Dansguardian and as such it shares much of its configuration variables and settings. A lot of [good documentation already exists for Dansguardian](http://contentfilter.futuragts.com/wiki/doku.php?id=Main%20Index) that we invite users to take a look at. It may be or particular use to take a look at the [big picture installation guide](http://contentfilter.futuragts.com/wiki/doku.php?id=big-picture_installation_guide).That said that can be a lot to digest so a quick intro is provided below.
 
 ## Differences
-Similarities apart, **many options are migrated** from the main config file, _e2guardian.conf_, the the per group config file, _e2guardianx.conf_ and of course references to _dansguardian_, including the name of the config files, have been replaced with _e2guardian_.
+Similarities apart, **many options are migrated** from the main config file, _e2guardian.conf_, the the per group config file, _e2guardianfx.conf_ and of course references to _dansguardian_, including the name of the config files, have been replaced with _e2guardian_.
 
 ## Filtering group
 Before we get into the nitty gritty of the config files it's important to understand a basic principle of E2G: filtering groups.
@@ -52,7 +52,7 @@ That said the settings worth mentioning are:
 - **language** , in case you want to change the language e2g works with
 - **loglevel**, which you may want to increase for debugging if you're having problems
 - **filterip**, if you are installing a server and want the service to be available on the network
-- **filterpors**, if you want to run E2G on a non standard port other than 8080
+- **filterports**, if you want to run E2G on a non standard port other than 8080
 - **proxyip**, where to find the proxy, squid or other, that e2g can use to fetch the pages
 - **filtergroups** , how many groups you want
 - **all your lists**, such as bannedsiteslist, etc, you can add your own lists too
