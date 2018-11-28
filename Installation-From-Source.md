@@ -1,7 +1,7 @@
 # Prerequisites
 Before you can compile from sources you need the standard development tools installed such as glibc, autoconf, automake, gcc, git, libadns1-dev, libpthread-stubs0-dev, libpcre3-dev,  libssl-dev, autogen, automake and make.
 
-If you are on a debian based distro you can install all the needed dependencies by referencing the one dansguardian uses by running the following command:
+If you are on a debian based distro you can install all the needed dependencies by referencing the one e2guardian uses by running the following command:
 
 > apt-get build-dep e2guardian
 
@@ -27,7 +27,7 @@ Done. Enjoy compiling.
 1. get the sources code either by downloading a tar from the [releases page](https://github.com/e2guardian/e2guardian/releases) or by cloning the repository ( git clone https://github.com/e2guardian/e2guardian.git )
 2. cd into the e2guardian directory
 3. run ./autogen.sh
-4. ./configure  '--prefix=/usr' '--enable-clamd=yes' '--with-proxyuser=e2guardian' '--with-proxygroup=e2guardian' '--sysconfdir=/etc' '--localstatedir=/var' '--enable-icap=yes' '--enable-commandline=yes' '--enable-email=yes' '--enable-ntlm=yes' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--enable-pcre=yes' '--enable-sslmitm=yes' 'CPPFLAGS=-mno-sse2 -g -O2' (for debuggin purposes you can also add '--enable-segv-backtrace')
+4. ./configure  '--prefix=/usr' '--enable-clamd=yes' '--with-proxyuser=e2guardian' '--with-proxygroup=e2guardian' '--sysconfdir=/etc' '--localstatedir=/var' '--enable-icap=yes' '--enable-commandline=yes' '--enable-email=yes' '--enable-ntlm=yes' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--enable-pcre=yes' '--enable-sslmitm=yes' 'CPPFLAGS=-mno-sse2 -g -O2' 
 5. run _make_ , this will compile e2guardian
 6. run _make install_ to install the e2guardian binaries
 
