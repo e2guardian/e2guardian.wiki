@@ -2,7 +2,7 @@
 This document details the installation of E2guardian (from now on E2G) on
 Ubuntu Xenial 16.04, but it should work on any Debian derivatives and reasonably recent versions of Ubuntu.
 
-E2Guardian does not work standalone and requires a proxy to be also installed.
+E2Guardian versions prior to v5 do not work standalone and requires a proxy to be also installed.
 The most common proxy software is Squid, but Ubuntu also ships other two
 lightweight proxies that may be installed to work with E2G, tinyproxy and oops.
 Examples will be provided for both proxies in the guide.
@@ -47,7 +47,7 @@ this point if you run _ps aux_ you should see about 20 e2guardian processes
 (that's expected, by default that's how many children are instantiated)
 
 # Installing your proxy
-Like previously mentioned E2G needs a proxy to actually fetch the web pages.
+Like previously mentioned E2G versions before v5 require a proxy to actually fetch the web pages. (In v5 having a proxy is optional)
 The most common one is squid, recommended for large/full blown installation,
 while tinyproxy is proably ideal for small setups and small boxes or virtual
 machines with less than 2GBs of ram.
