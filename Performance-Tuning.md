@@ -6,7 +6,9 @@ Before you can do any performance tuning you need to size your network and expec
 
 Second, it's important to keep in mind that requesting a website is not one request, but likely several dozens. Think about all the javascript, css and image files, then the ads etc, a modern web page can trigger even hundreds of requests. And if you are using a browser with some kind of prefetching, for example Chrome will try to prefetch the top results from a google search, that number can be even higher.
 
-Third, you should bear in mind that one E2G process handles one connection at a time. Therefore to serve in parallel all the requests from a single user viewing a single web page can be much higher than you'd expect (ie > 1 :smile:). This is very important when tuning for best performances.
+Third, you should bear in mind that one E2G process (for v4 and later one E2G worker thread) handles one connection at a time. Therefore to serve in parallel all the requests from a single user viewing a single web page can be much higher than you'd expect (ie > 1 :smile:). This is very important when tuning for best performances.
+
+Note: These tuning notes relate to v3 and earlier. v4 on-wards uses a single E2G process with multiple threads, which simplifies tuning somewhat.
 
 # The configuration variables
 In the main config file, _e2guardian.conf_, there are 6 main variables that control the number of processes e2g will use and that have the biggest impact on performances. These are:
