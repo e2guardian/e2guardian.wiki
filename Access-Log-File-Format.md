@@ -8,7 +8,8 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 * Extra fields in log formats type 7,8 are given at end.
 
-1. Request time - in utime format - this format is easier to parse and to sort/merge logs
+1. Time stamp(s) - Request timestamp in utime format - this format is easier to parse and to sort/merge logs.  
+   If logtimestamp = on the format is 'start_utime finish_utime' else just 'start_utime' (default)
 
 2. e2g server name (blanked in log formats 6 and 8)
 
@@ -32,7 +33,7 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 12. Squid result code - not used - always blank
 
-13. Duration - length of time (in seconds) for request to complete.
+13. Duration - length of time (in milliseconds) for request to complete.
 
 14. Squid peer code - not used - always blank
 
