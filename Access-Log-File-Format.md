@@ -17,7 +17,7 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 4. Client IP (if logclientnameandip = on, otherwise this field is skipped)
 
-5. Client host name (if logclienthostnames = on, otherwise show client IP)
+5. Client host name (if logclienthostnames = on show DNS reverse look-up, otherwise show client IP)
 
 6. URL requested
 
