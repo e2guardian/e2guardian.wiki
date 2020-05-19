@@ -4,7 +4,7 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 * Fields are tab delimited.
 
-* If usedashforblank is 'on' (default setting) blank fields are show as '-' for better human readability.
+* If usedashforblank is 'on' (default setting) blank fields are shown as '-' for better human readability.
 
 * Extra fields in log formats type 7,8 are given at end.
 
