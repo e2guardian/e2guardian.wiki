@@ -8,8 +8,8 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 * Extra fields in log formats type 7,8 are given at end.
 
-1. Time stamp(s) - Request timestamp in utime format - this format is easier to parse and to sort/merge logs.  
-   If logtimestamp = on the format is 'start_utime finish_utime' else just 'start_utime' (default)
+1. Time stamp(s) - Timestamp when request is completed in utime format - this format is easier to parse and to sort/merge logs.  
+   
 
 2. e2g server name (blanked in log formats 6 and 8)
 
