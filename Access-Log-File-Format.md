@@ -15,9 +15,9 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 3. User name (note this will show ip or port number when these are used for authentication and no user name is available)
 
-4. Client IP (if logclientnameandip = on, otherwise this field is skipped)
+4. Client IP (if logclientnameandip = 'off' this field is skipped)
 
-5. Client host name (if logclienthostnames = on show DNS reverse look-up, otherwise show client IP)
+5. Client host name (if logclienthostnames = 'on' show DNS reverse look-up, otherwise show client IP)
 
 6. URL requested
 
@@ -29,7 +29,7 @@ The log file format for the current log file format (types 5,6,7,8) follows:
 
 10. Mime type
 
-11. User agent (if loguseragent is on - otherwise blank)
+11. User agent (if loguseragent is 'on' - otherwise blank)
 
 12. Squid result code - not used - always blank
 
