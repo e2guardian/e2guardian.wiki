@@ -19,7 +19,7 @@ A separate encrypted connection to the target server is set up.  The resulting h
 Before you proceed any further please make sure that your E2G installation is compiled with _sslmitm_ support otherwise it just won't work. To check you can run _e2guardian -version_ and in the output look for _--enable-sslmitm=yes_. If you cannot see that then your e2guardian installation does not support SSL traffic interception.
 
 ## Generating the necessary SSL certs
-You can place all the certificates wherever you'd like, but make sure they are not exposed, especially the private keys. _/etc/e2gaurdian/ssl_ is a good default (note you will have to create the dir yourself).
+You can place all the certificates wherever you'd like, but make sure they are not exposed, especially the private keys. _/etc/e2guardian/private_ is a good default (note you will have to create the dir yourself).
 
 1. Generate a key for the rootCA: _openssl genrsa 4096 > private_root.pem_
 2. Generate the root CA certificate: _openssl req -new -x509 -days 3650 -key private_root.pem -out my_rootCA.crt_
@@ -30,12 +30,12 @@ You can place all the certificates wherever you'd like, but make sure they are n
 ## Configuring E2G 
 To get MITM to work you need to configure it in the main config file, e2guardian.conf, and then enable it on the group config, e2guardianfx.conf.
 
-    cacertificatepath = '/usr/local/etc/e2guardian/my_rootCA.crt'
-    caprivatekeypath = '/usr/local/etc/e2guardian/private_root.pem'
-    certprivatekeypath = '/usr/local/etc/e2guardian/private_cert.pem'
-    generatedcertpath = '/usr/local/etc/e2guardian/generatedcerts'
+    cacertificatepath = '/usr/local/etc/e2guardian/private/my_rootCA.crt'
+    caprivatekeypath = '/usr/local/etc/e2guardian/private/private_root.pem'
+    certprivatekeypath = '/usr/local/etc/e2guardian/private/private_cert.pem'
+    generatedcertpath = '/usr/local/etc/e2guardian/private/generatedcerts'
 
-To enable MITM for a specific group set sslmitm = on in that grou's e2guardianfx.conf file.
+To enable MITM for a specific group set sslmitm = on in that group's e2guardianfx.conf file.
 
 A note about _sslcertcheck_, to not be confused with _mitmcheckcert_: former is only used when mitm is off, it makes a connect to the proxy to check the target host certificate and will abort client connection if cert check fails; _mitmcheckcert_ is by default on in MITM mode and does a certificate check on making a SSL connection to a target host after e2g has already established a ssl session with the browser and if cert check fails a block page is returned to the user with the reason for the block.
 
