@@ -9,8 +9,7 @@ If you need help please look through the pages and this wiki and if that doesn't
 
 * Built-in content scanner plugin system which includes AV scanning.
 * Can be configured to have multiple filter configurations to provide varying degrees of web filtering to different groups of users.
-* SSL Inspection (Version 3.1 Needed)
-* NTLM and persistent connection support.
+* SSL Inspection
 * Digest authentication support
 * Basic authentication support
 * IP authentication support
@@ -27,7 +26,6 @@ If you need help please look through the pages and this wiki and if that doesn't
 * Many performance improvements
 * Updates to handle all current web technology trends
 * Blanket SSL blocking so you can block SSL anonymous proxies (without using SSL Bump)
-* Limit POST size (upload)
 * Temporary bypass provides a “click to acknowledge” capability
 * Referer Exceptions Exceptions based on URL in referring url
 * Time Based Blocking
