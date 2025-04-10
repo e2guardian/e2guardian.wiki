@@ -17,7 +17,7 @@ To get it, go to the E2G's github and click on releases:
 https://github.com/e2guardian/e2guardian/releases
 
 On that page the top release should be the stable one, but check the message
-associated with it. At the time of this howto latest stable is 3.5.0. You can
+associated with it. At the time of this howto latest stable is 5.5.8. You can
 also directly access the latest release by using this link:
 
 https://github.com/e2guardian/e2guardian/releases/latest
