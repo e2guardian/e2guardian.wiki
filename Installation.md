@@ -5,7 +5,6 @@ You can install E2Guardian on any linux based system and guidelines are provided
 
 [2. Install on Ubuntu](Installation-on-Ubuntu-or-Debian)  
 
-[3. Install on Slackware](Installation-on-Slackware)  
 
 ## Prerequisites
 Regardless of how you install e2guardian, **you will need a working proxy on your network** (not true with 5.x) that E2G can leverage to actually fetch the pages. The most commonly used proxy is Squid, but tinyproxy or oops will work too (or any other for that matters).
