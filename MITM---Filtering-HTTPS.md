@@ -11,7 +11,7 @@ The biggest hurdle is that in order for MITM to be usable a private root CA cert
 
 Even in v5 which has a transparent proxy mode for https, setting up autoproxy detection is a good idea, as implicit proxy mode is preferable to transparent mode.
 
-A minimum of openssl v1.1.0 will is required from e2g v5.5 onwards.
+A minimum of openssl v1.1.0 is required from e2g v5.5 onwards.
 
 # How it works
 The request from the client is intercepted, a spoofed certificate supplied for the target site and an encrypted connection made back to the client.
@@ -45,8 +45,6 @@ A note about _mitmcheckcert_ is by default on in MITM mode and does a certificat
 # Filtering lists and MITM
 Sites in the exception lists are treated in the same way as before (i.e. NOT unencrypted) so sites dealing with sensitive information that should not be intercepted (e.g. bank finance, account logins, etc) and other sites
 deemed 'safe' can be made exempt from being examined.
-
-Also if option  onlymitmsslgrey = 'on' then only sites in the greysslsitelist will be MITM - This may be useful if you have limited processing power on your system.
 
 # Browser setup
 Because a connection is intercepted and re-encrypted with a self-signed certificate, browsers will throw an error that the connection is not safe. To fix this all clients will need to install and trust your CA/certificate.
