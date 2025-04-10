@@ -1,1 +1,0 @@
-For Slackware please see [this guide](https://www.dalacor.co.uk/e2guardian.php) by @dalacor.
