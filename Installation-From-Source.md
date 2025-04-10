@@ -11,7 +11,7 @@ If you are on a debian based distro you can install all the needed dependencies 
 E2G sources can be downloaded directly from the git repository or from a tarball. Tarballs are available at the release page, for latest you can use this [link](https://github.com/e2guardian/e2guardian/releases/latest).
 
 ### Selecting a git branch to compile
-If you are trying to compile a specific version or test the dev version, you should be cloning the git repository and then use whatever target branch is appropriate for your task. So for example if you are interested in the dev branch, at the time of speaking,that would be [v5develop](https://github.com/e2guardian/e2guardian/tree/v5develop) or to compile the new 5.2 release that would be [v5.2](https://github.com/e2guardian/e2guardian/tree/v5.2).
+If you are trying to compile a specific version or test the dev version, you should be cloning the git repository and then use whatever target branch is appropriate for your task. So for example if you are interested in the v5.6 dev branch, at the time of speaking,that would be [v5.6](https://github.com/e2guardian/e2guardian/tree/v5.5) or to compile the current stable 5.5 release that would be [v5.5](https://github.com/e2guardian/e2guardian/tree/v5.5).
 
 Steps:
 * git clone https://github.com/e2guardian/e2guardian.git
