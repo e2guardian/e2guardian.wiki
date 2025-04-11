@@ -36,7 +36,7 @@ Please see pick from a topic below depending on what you're looking for:
 
 [1 - Installation](Installation)
 
-[2 - Reporting an issue](Reporting Issues)
+[2 - Reporting an issue](Reporting_Issues)
 
 [3 - Configuration](Configuration) 
 
