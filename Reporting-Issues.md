@@ -1,5 +1,5 @@
 ## Report an issue
-If you'd like to report an issue please use the [E2G's Issue tracker](https://github.com/e2guardian/e2guardian/issues). Please stick to actual issue and feature requests for this tracker. If you just have a question use the group mentioned in the previous section.
+If you'd like to report an issue please use the [E2G's Issue tracker](https://github.com/e2guardian/e2guardian/issues). Please stick to actual issue and feature requests for this tracker. If you just have a question use the e2guardian Google group https://groups.google.com/forum/#!forum/e2guardian.
 
 If you are reporting an issue please be sure to mention the following information:
 
