@@ -1,3 +1,5 @@
+## E2guardian Features
+
 * Built-in content scanner plugin system which includes AV scanning.
 * Can be configured to have multiple filter configurations to provide varying degrees of web filtering to different groups of users.
 * SSL Inspection
