@@ -7,7 +7,7 @@ In case of the site being banned the user gets a proper block page as usual and 
 
 The biggest hurdle is that in order for MITM to be usable a private root CA certificate has to be installed on each browser and that more processing power is needed on the server in order to encrypt and decrypt the traffic.
 
-**Please Note: In old versions before v5 SSL MITM was ONLY available in IMPLICIT PROXY mode and redirecting port 443 to the e2guardian port did NOT WORK. If you wanted your users have a 'transparent' service you had to set up a method of automatic proxy detection, such as WPAD. 
+**Please Note:** In old versions before v5 SSL MITM was ONLY available in IMPLICIT PROXY mode and redirecting port 443 to the e2guardian port did NOT WORK. If you wanted your users have a 'transparent' service you had to set up a method of automatic proxy detection, such as WPAD. 
 
 Even in v5 which has a transparent proxy mode for https, setting up autoproxy detection is a good idea, as implicit proxy mode is preferable to transparent mode.
 
