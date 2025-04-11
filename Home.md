@@ -36,11 +36,11 @@ Please see pick from a topic below depending on what you're looking for:
 
 [1 - Installation](Installation)
 
-[2 - Reporting an issue](Reporting_Issues)
+[2 - Reporting an issue](Reporting+Issues)
 
 [3 - Configuration](Configuration) 
 
-[4 - Performance tuning](Performance_Tuning)
+[4 - Performance tuning](Performance+Tuning)
 
 ## Contact information and help
 If you'd like to reach out to developers and the rest of the community the best way is the Google Group:
