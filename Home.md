@@ -10,8 +10,6 @@ If you need help please look through the pages and this wiki and if that doesn't
 * Built-in content scanner plugin system which includes AV scanning.
 * Can be configured to have multiple filter configurations to provide varying degrees of web filtering to different groups of users.
 * SSL Inspection
-* Digest authentication support
-* Basic authentication support
 * IP authentication support
 * DNS authentication support
 * Header analysis and manipulation - you can also manipulate cookies -
