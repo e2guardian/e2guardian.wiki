@@ -5,7 +5,7 @@ E2guardian is a fork of Dansguardian Project with many improvements and bug fixe
 
 If you need help please look through the pages and this wiki and if that doesn't help considering asking on the [Google group](https://groups.google.com/forum/#!forum/e2guardian) before opening an issue.  
 
-## Features
+## [Features](Features)
 
 * Built-in content scanner plugin system which includes AV scanning.
 * Can be configured to have multiple filter configurations to provide varying degrees of web filtering to different groups of users.
