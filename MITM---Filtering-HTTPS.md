@@ -43,8 +43,8 @@ To enable MITM for a specific group set sslmitm = on in that group's e2guardianf
 A note about _mitmcheckcert_ is by default on in MITM mode and does a certificate check on making a SSL connection to a target host after e2g has already established a ssl session with the browser and if cert check fails a block page is returned to the user with the reason for the block.
 
 # Filtering lists and MITM
-Sites in the exception lists are treated in the same way as before (i.e. NOT unencrypted) so sites dealing with sensitive information that should not be intercepted (e.g. bank finance, account logins, etc) and other sites
-deemed 'safe' can be made exempt from being examined.
+Sites in the exception lists are treated in the same way as before (i.e. NOT decrypted) so sites dealing with sensitive information that should not be intercepted (e.g. bank finance, account logins, etc) and other sites
+deemed 'safe' should be made exempt from being examined by putting them in an exception list.
 
 # Browser setup
 Because a connection is intercepted and re-encrypted with a self-signed certificate, browsers will throw an error that the connection is not safe. To fix this all clients will need to install and trust your CA/certificate.
